@@ -1,0 +1,5 @@
+type,campaign,impressions,clicks,spend,ad_sales
+Product,A,10000,200,200,1200
+Product,B,5000,60,100,200
+Product,C,0,0,0,0
+Shop,D,15000,250,400,2000
