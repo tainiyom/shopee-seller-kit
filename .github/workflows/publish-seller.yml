@@ -1,0 +1,30 @@
+name: Publish Seller Kit
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-seller.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.actor == 'tainiyom'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify and publish reviewed student files
+        shell: bash
+        run: |
+          set -euo pipefail
+          package=seller-kit-v1.1.0.zip
+          digest=80eee87cedc67a316b9e1ca9a0e5506121e1c63e92cfc97303d0c4e84d4708e0
+          echo "$digest  $package" | sha256sum --check
+          unzip -o "$package"
+          test -f .claude-plugin/marketplace.json
+          test -f plugins/seller-kit/.claude-plugin/plugin.json
+          test "$(find plugins/seller-kit/skills -name SKILL.md | wc -l)" -ge 14
+          git add .claude-plugin/marketplace.json plugins/seller-kit README.md SKILLS.md WORKSHOP.md demo.csv ads.csv settings.example.md install.py version.json Seller-Private.txt build-release.py
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Publish plugin and skills from $package"
+          git push origin HEAD:main
