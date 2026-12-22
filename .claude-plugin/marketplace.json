@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "description": "Shopee Seller Automation"
+  },
+  "name": "seller-kit",
+  "owner": {
+    "name": "Gle Growth Lab"
+  },
+  "plugins": [
+    {
+      "author": {
+        "name": "Gle Growth Lab"
+      },
+      "name": "seller-kit",
+      "version": "1.1.0",
+      "description": "Shopee Seller Automation • Gle Growth Lab",
+      "source": "./plugins/seller-kit"
+    }
+  ]
+}
