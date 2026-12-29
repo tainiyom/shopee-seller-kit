@@ -14,7 +14,7 @@ item['version']=m['plugins'][0]['version']=v
 save(a,m)
 save(b,item)
 skills=sorted(plugin.glob('skills/seller-*/SKILL.md'))
-assert len(skills)>=14
+assert len(skills)>=23
 save(p/'version.json',dict(version=v,skills={f.parent.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in skills}))
 f=p/'README.md'
 f.write_text(re.sub(r'รุ่น \d+\.\d+\.\d+','รุ่น '+v,f.read_text(encoding='utf8')),encoding='utf8')

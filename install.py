@@ -21,7 +21,7 @@ def deploy(root,project,check):
         b=(folder/'skills'/n/'SKILL.md').read_bytes()
         require(sha(b)==h and ('\nname: '+n+'\n').encode() in b,'Invalid skill '+n)
         skills[n]=b
-    require(len(skills)>=14 and 'seller-start' in skills,'Incomplete kit')
+    require(len(skills)>=23 and 'seller-start' in skills,'Incomplete kit')
     dest=project/'.agents'/'skills'
     state=project/'.seller-kit'
     for d in [project/'.agents',dest,state,state/'version.json',state/'install.py']:

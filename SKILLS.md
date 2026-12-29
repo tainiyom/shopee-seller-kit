@@ -14,3 +14,15 @@
 - seller-video · วางแผน Shopee Video — Seller วิเคราะห์คลิปและเขียนสคริปต์
 - seller-affiliate · ประเมินค่าคอมฝั่งผู้ขาย — Seller หาเพดานคอม Affiliate
 - seller-daily · ออกแบบรายงานและ Automation — Seller วางงานรายวันและร่าง LINE OA
+
+## คม • วิเคราะห์และเตรียมแอด
+
+- seller-kom-ads-optimizer · ภาพรวมแอดทุกช่องทาง — คม ตรวจแอดทั้งร้าน
+- seller-kom-gmv-max-product · GMV Max Product รายสินค้า — คม ปรับแอดสินค้า
+- seller-kom-gmv-max-shop · GMV Max Shop ระดับแคมเปญ — คม ปรับแอดร้านค้า
+- seller-kom-search-keywords · คำค้นหาโฆษณาร้านค้า — คม ตรวจคำค้นหา
+- seller-kom-rule-adjust · กฎทางเลือกเฉลี่ย 3 วัน — คม ปรับแอดตามกฎ 3 วัน
+- seller-kom-cpas-in-shop · CPAS ผ่าน Seller Centre — คม วิเคราะห์ CPAS ในร้าน
+- seller-kom-cpas-meta · สร้างแผน CPAS ใน Meta จากชิ้นงาน — คม วางแผน CPAS Meta
+- seller-kom-sub-id · จับคู่ลิงก์และ Sub ID ของชิ้นงาน CPAS — คม ติด Sub ID ให้แอด
+- seller-kom-tiktok · TikTok Shop GMV Max บทเสริม — คม TikTok คำนวณ ROI

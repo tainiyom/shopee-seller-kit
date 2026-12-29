@@ -12,7 +12,7 @@
         "name": "Gle Growth Lab"
       },
       "name": "seller-kit",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Shopee Seller Automation • Gle Growth Lab",
       "source": "./plugins/seller-kit"
     }
