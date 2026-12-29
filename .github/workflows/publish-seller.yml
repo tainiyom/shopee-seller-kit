@@ -17,13 +17,13 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          package=seller-kit-v1.1.0.zip
-          digest=80eee87cedc67a316b9e1ca9a0e5506121e1c63e92cfc97303d0c4e84d4708e0
+          package=seller-kit-v1.2.0.zip
+          digest=9c887056a03efebf09ca56f6846b3d1fa3a3fa027f5b477672a5e6082b6a88a7
           echo "$digest  $package" | sha256sum --check
           unzip -o "$package"
           test -f .claude-plugin/marketplace.json
           test -f plugins/seller-kit/.claude-plugin/plugin.json
-          test "$(find plugins/seller-kit/skills -name SKILL.md | wc -l)" -ge 14
+          test "$(find plugins/seller-kit/skills -name SKILL.md | wc -l)" -ge 23
           git add .claude-plugin/marketplace.json plugins/seller-kit README.md SKILLS.md WORKSHOP.md demo.csv ads.csv settings.example.md install.py version.json Seller-Private.txt build-release.py
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Publish plugin and skills from $package"
